@@ -1,0 +1,18 @@
+# Instalar PRIMERO PyTorch con CUDA desde https://pytorch.org (selector "Get Started"), por ejemplo:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# Luego:
+#   pip install -r requirements.txt
+transformers>=4.57
+accelerate
+peft
+bitsandbytes
+ultralytics
+kagglehub
+faiss-cpu
+imagehash
+gradio
+rouge-score
+pandas
+matplotlib
+ipykernel
+python-docx

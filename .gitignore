@@ -1,0 +1,19 @@
+# Entorno y cachés (se crean al ejecutar el notebook)
+.venv/
+venv/
+cache/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Datos, modelos y salidas pesadas generadas por el notebook
+proyecto_epp/
+*.zip
+*.pt
+*.safetensors
+*.bin
+runs/
+
+# Actas y registros generados en la demo
+resultados/actas/
+registro_aprobaciones.jsonl

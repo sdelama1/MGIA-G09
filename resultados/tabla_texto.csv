@@ -1,0 +1,9 @@
+sistema,tarea,rougeL,lat
+base,acta,0.204,50.075
+base,charla,0.169,49.756
+base,diagnostico,0.204,48.299
+base,seguimiento,0.317,7.4
+qlora,acta,0.967,35.051
+qlora,charla,0.984,33.162
+qlora,diagnostico,0.863,35.215
+qlora,seguimiento,1.0,6.062

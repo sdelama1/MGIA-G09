@@ -1,0 +1,1364 @@
+﻿sistema,tarea,imagen,generado,referencia
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-8736362.jpg,"**Diagnóstico de Seguridad – Área de Trabajo**
+
+**Observación:**  
+En la imagen, se observa a una persona en primer plano vestida con bata blanca, mascarilla, guantes y lentes de protección. En el fondo, se ven otras personas sentadas, algunas con mascarillas, pero **ninguna lleva casco, chaleco reflectivo ni guantes de protección visibles**.
+
+**EPP Faltante (detectado en el entorno):**  
+- **Casco de seguridad**: Faltante en todas las personas visibles (5 personas sin casco).  
+- **Chaleco reflectivo**: Faltante en todas las personas visibles (5 personas sin chaleco).  
+- **Guantes de protección**: Faltante en todas las personas visibles (0 personas con guantes, según detección).  
+- **Lentes de protección**: Presentes en la persona en primer plano, pero no se observa en las demás.
+
+**Riesgo:**  
+- **Riesgo alto**: La ausencia de casco y chaleco en el entorno expone a los trabajadores a riesgos de caídas, impactos y visibilidad reducida en entornos al aire libre.  
+- **Riesgo moderado**: La ausencia de guantes de protección en el entorno no se puede evaluar con precisión, ya que no se observa su uso en las personas visibles, pero no se puede confirmar su ausencia en todos los trabajadores.
+
+**Recomendación:**  
+- Implementar un protocolo de uso obligatorio de casco y chaleco reflectivo en todas las áreas de trabajo.  
+- Realizar charlas de 5 minutos con los trabajadores para reforzar la importancia del uso de EPP.  
+- Verificar la presencia de guantes de protección",Se observan 5 personas: 5 sin casco de seguridad; 5 sin chaleco reflectivo. Nivel de riesgo: alto. Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito.
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-13925900.jpg,"**Diagnóstico de Riesgo - Observación de Área de Trabajo**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** [Insertar ubicación específica]  
+**Supervisor de SST:** [Nombre del supervisor]  
+**Observador:** [Tu nombre o cargo]  
+**Documento:** Acta de Observación - Riesgo de EPP Faltante
+
+---
+
+**Descripción de la escena:**
+
+Imagen en blanco y negro de un área de trabajo al aire libre, con un vehículo modificado (posiblemente camión o furgoneta) estacionado en una calle con pavimento húmedo. Tres personas están presentes en la escena:
+
+- Una persona en primer plano, de pie junto al vehículo, sin casco, sin chaleco, sin guantes y sin lentes.
+- Una segunda persona, parcialmente visible detrás del vehículo, sin casco, sin chaleco, sin guantes y sin lentes.
+- Una tercera persona, en segundo plano, también sin casco, sin chaleco, sin guantes y sin lentes.
+
+**Evaluación de riesgos:**
+
+- **Riesgo de lesiones por impacto o caídas:** Alta. Las personas están en un entorno con vehículos y pavimento húmedo, lo que aumenta el riesgo de deslizamiento y caídas.
+- **Riesgo de exposición a elementos peligrosos:** Alta. La ausencia de EPP (casco, chaleco, guantes, lentes) expone a las personas a riesgos de impacto, cortes, quemaduras y daño ocular.
+- **Riesgo de accidentes por falta de protección:** Alta. La ausencia de EPP en un entorno de trabajo no controlado aumenta significativamente la probabilidad","Nivel de riesgo alto. Hallazgos: 2 sin casco de seguridad; 2 sin chaleco reflectivo; 2 sin guantes de protección; 2 sin lentes de seguridad (de 3 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7219182.jpg,"**Diagnóstico de Seguridad – Área de Trabajo**
+
+**Observación:**  
+La persona en la imagen manipula un material de vidrio o plástico transparente, con las manos expuestas y sin protección. No se observa uso de guantes, casco, chaleco ni lentes de protección.
+
+**EPP Faltante:**  
+- Guantes de protección (1 faltante)
+
+**Riesgo Evaluado:**  
+- Riesgo de cortes por contacto directo con material frágil o agresivo.  
+- Riesgo de lesiones por fragmentación del material si se rompe.  
+- Riesgo de exposición a fragmentos de vidrio si el material se rompe.
+
+**Valoración de Riesgo:**  
+- **Riesgo: Medio a Alto**  
+  - La manipulación de materiales frágiles sin protección implica un riesgo significativo de lesiones por cortes o heridas por fragmentación.  
+  - La ausencia de guantes es un factor crítico en la protección de las manos.
+
+**Recomendación:**  
+- Asegurar el uso obligatorio de guantes de protección en áreas de manipulación de materiales frágiles o cortantes.  
+- Revisar la normativa de SST para confirmar el tipo de guantes requeridos en este tipo de actividad.
+
+**Nota:**  
+No se observa uso de casco, chaleco ni lentes, lo cual podría representar otros riesgos no evaluados en este diagnóstico. Se recomienda una revisión general de EPP en la zona.
+
+---
+
+*Documento en borrador. Aprobación del Supervisor de SST requerida.*","Se observan 1 personas: 1 sin guantes de protección. Nivel de riesgo: bajo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-4621908.jpg,"**Diagnóstico de Riesgo – Acta de Observación**
+
+**Fecha:** [Insertar fecha]  
+**Hora:** [Insertar hora]  
+**Lugar:** Área de trabajo con máquina de coser industrial  
+**Observador:** [Nombre del supervisor o asistente]  
+**Revisión:** [Nombre del supervisor de SST]
+
+---
+
+**Descripción de la escena:**  
+Un operario está trabajando con una máquina de coser industrial. El entorno muestra prendas de vestuario colgadas en el fondo, y el operario está en posición de trabajo, con la mano en contacto directo con la máquina y el material.
+
+**EPP faltante identificado (según detección YOLO):**  
+- **Casco de seguridad:** No presente.  
+- **Chaleco reflectivo:** No presente.  
+- **Guantes de protección:** No presentes.  
+- **Lentes de seguridad:** No presentes.
+
+**Riesgo evaluado:**  
+**Riesgo Alto.**  
+- **Exposición a riesgos mecánicos:** La máquina de coser es de gran potencia y el operario está en contacto directo con sus componentes móviles.  
+- **Riesgo de lesiones por impacto o pinchazos:** No hay protección manual ni ocular.  
+- **Riesgo de accidentes por falta de visibilidad o protección en entornos con iluminación variable.**
+
+**Acciones inmediatas recomendadas:**  
+1. **Detener inmediatamente el trabajo** del operario hasta que se implementen las medidas de protección.  
+2. **Entregar EPP faltante:** Casco, guantes y lentes de seguridad.  
+3. **Realizar una charla de 5 minutos con el operario** para explicar la importancia de los EPP y cómo se deben usar","Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5973994.jpg,"**Diagnóstico de Seguridad – Área de Trabajo**
+
+**Observación:**  
+El trabajador está operando una máquina de carpintería (posiblemente una sierra o taladro). No lleva casco, chaleco, guantes ni lentes de protección. El entorno sugiere trabajo manual con materiales de madera, donde el riesgo de lesiones por impacto, cortes o desprendimientos es alto.
+
+**EPP Faltante:**  
+- Casco de seguridad (falta)  
+- Chaleco reflectivo (falta)  
+- Guantes de protección (falta)  
+- Lentes de protección (presentes, pero no se confirma que sean de seguridad industrial)
+
+**Riesgo Valorado:**  
+**Alto** – La ausencia de casco y guantes expone al trabajador a riesgos de lesiones por impacto y cortes. La falta de chaleco reduce la visibilidad en entornos con tráfico de personas. Aunque lleva lentes, no se puede confirmar que sean de protección contra partículas o luz.
+
+**Recomendación Inmediata:**  
+- Asegurar el uso obligatorio de casco, guantes y chaleco reflectivo en esta área.  
+- Verificar que los lentes sean de protección contra partículas o luz, según la normativa vigente.
+
+**Nota:**  
+Este diagnóstico se basa únicamente en lo observado en la imagen. El supervisor debe verificar la normativa aplicable y aprobar el documento.
+
+---  
+*Documento en borrador. Aprobación del supervisor requerida.*","Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-586103.jpg,"**Diagnóstico de Riesgo - Observación de Área de Trabajo**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** Área de mantenimiento de estructura industrial (identificada como zona de trabajo de Agroindustrial Costa Norte S.A.C.)  
+**Supervisor de SST:** [Nombre del supervisor]  
+**Observador:** [Tu nombre o cargo]  
+
+---
+
+**Descripción de la escena:**  
+Se observa un gran componente industrial (posiblemente parte de un sistema de procesamiento o maquinaria de gran envergadura) en un almacén o fábrica con techos altos y iluminación artificial. Tres personas están trabajando en el área, cerca del componente. El entorno presenta elementos de seguridad como barreras y estaciones de trabajo, pero no se observa un sistema de señalización de riesgo o barreras de seguridad activas.
+
+---
+
+**EPP Faltante (Especificaciones observadas):**
+
+- **Casco de seguridad:** 1 persona sin casco.  
+- **Chaleco reflectivo:** 1 persona sin chaleco.  
+- **Guantes de protección:** 1 persona sin guantes.  
+- **Lentes de seguridad:** 0 personas sin lentes.
+
+---
+
+**Riesgos Identificados:**
+
+1. **Riesgo de caída de objetos o estructuras:**  
+   El componente industrial es de gran tamaño y parece estar en proceso de mantenimiento o inspección. La ausencia de casco en una persona expone a riesgos de lesiones por impacto directo o por objetos que puedan caer del componente.
+
+2. **Riesgo de exposición a elementos en movimiento o de alta energía:**  
+   La persona sin chaleco no tiene protección contra la exposición a luz, calor, vibraciones o elementos en movimiento. Además, la ausencia","Diagnóstico de seguridad
+Personas visibles: 2
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 2 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-1046151.jpg,"**Diagnóstico de Riesgo - Observación de Área de Trabajo**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** [Insertar ubicación específica]  
+**Observador:** [Nombre del supervisor o asistente]  
+**Documento:** Acta de Observación - SST
+
+---
+
+**Descripción de la escena:**  
+Se observa a un trabajador en un entorno de oficina o área de control, con una cámara de acción montada en un gimbal. El trabajador está de espaldas, con la cabeza ligeramente girada hacia la izquierda, y no se observa que esté usando casco, chaleco, guantes ni lentes de protección.
+
+**EPP faltante identificado:**  
+- **Casco de seguridad:** No se observa.  
+- **Chaleco reflectivo:** No se observa.  
+- **Guantes de protección:** No se observa.  
+- **Lentes de seguridad:** No se observa.
+
+**Valoración del riesgo:**  
+- **Riesgo de caída de objetos o accidentes en entornos de trabajo:** No se aplica, ya que no se observa actividad de manipulación de materiales o riesgo de caída.  
+- **Riesgo de exposición a elementos peligrosos:** No se observa.  
+- **Riesgo de exposición a radiación o sustancias químicas:** No se observa.  
+- **Riesgo de exposición a elementos de seguridad en entornos de trabajo:** No se observa.  
+- **Riesgo de exposición a elementos de seguridad en entornos de trabajo:** No se observa.  
+- **Riesgo de exposición a elementos de seguridad en entornos de trabajo:** No se observa.  
+- **Riesgo de exposición a elementos de seguridad","Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7292895.jpg,"**Diagnóstico de Riesgo – Acta de Observación**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** Área de manipulación de granos de café – Agroindustrial Costa Norte S.A.C.  
+**Observador:** [Nombre del supervisor o asistente]  
+**Duración estimada de la observación:** 5 minutos
+
+---
+
+**Descripción de la escena:**  
+Un trabajador manipula un recipiente de madera con granos de café. Está en posición sentada, con las piernas cruzadas, y sostiene el recipiente con ambas manos. No se observa uso de casco, chaleco, guantes ni lentes de protección. El trabajador viste una camisa de color beige, pantalones cortos negros y sandalias azules. El entorno es un área de trabajo al aire libre o semiabierto, con bolsas y papeles alrededor.
+
+---
+
+**EPP faltante (según detección YOLO):**  
+- **Sin guantes de protección** → 1 persona  
+- **Sin casco de seguridad** → 0  
+- **Sin chaleco reflectivo** → 0  
+- **Sin lentes de seguridad** → 0  
+
+---
+
+**Evaluación del riesgo:**  
+**Riesgo: MEDIO a ALTO**  
+- **Justificación:**  
+  - El trabajador manipula granos de café, que pueden ser abrasivos, calientes o contener partículas que causan irritación o lesiones por contacto directo.  
+  - No hay evidencia de protección manual (guantes), lo que aumenta el riesgo de lesiones por fricción, abrasión o contaminales.  
+  - El entorno no muestra protección contra impactos o caídas, y no hay evidencia de protección","Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin guantes de protección
+Nivel de riesgo: bajo
+Riesgos: Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5186380.jpg,"**Diagnóstico de Seguridad – Área de Trabajo**
+
+**Observación:**  
+Se identifican dos personas en un entorno de trabajo no industrial, con vestimenta casual y sin equipamiento de protección personal (EPP) visible.
+
+**EPP Faltante (según detección YOLO):**  
+- 1 persona sin casco de seguridad  
+- 1 persona sin chaleco reflectivo  
+- 1 persona sin guantes de protección  
+- 1 persona sin lentes de seguridad  
+
+**Riesgo Evaluado:**  
+Riesgo alto. Aunque no se observa actividad específica de peligro, la ausencia de EPP en un entorno que podría implicar riesgos de caídas, impactos, exposición a materiales o elementos en movimiento, y/o riesgos de visibilidad, representa una vulnerabilidad significativa.
+
+**Nota:**  
+La imagen no muestra evidencia de actividad industrial ni de peligros específicos. La evaluación se basa únicamente en la presencia de personas y en la detección de EPP faltante. No se puede confirmar el contexto de trabajo ni el tipo de peligro presente.
+
+**Recomendación:**  
+Realizar una charla de 5 minutos con los trabajadores para verificar el contexto de trabajo, explicar la necesidad de EPP y establecer protocolos de uso. Revisar el plan de SST para asegurar que el EPP sea requerido en todos los contextos de trabajo.
+
+**Documento en Borrador – Aprobación del Supervisor de SST requerida.**","Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 2 sin lentes de seguridad (de 2 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+base,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-12276940.jpg,"**Diagnóstico de Seguridad – Área de Trabajo (Borrador para Supervisor de SST)**
+
+**Observación:**  
+En la imagen se observan 5 personas en la zona de preparación de alimentos, con evidente actividad de trabajo en un entorno de cocina industrial.  
+
+**EPP Faltante (según detección YOLO):**  
+- **Casco de seguridad:** 5 personas sin casco.  
+- **Chaleco reflectivo:** 5 personas sin chaleco.  
+- **Guantes de protección:** 1 persona sin guantes.  
+- **Lentes de seguridad:** 1 persona sin lentes.  
+
+**Riesgo Evaluado:**  
+- **Riesgo alto** por ausencia de casco y chaleco en todos los trabajadores, lo que incrementa el riesgo de caídas, impactos y exposición a calor o químicos.  
+- **Riesgo moderado** por ausencia de guantes y lentes, lo que expone a lesiones por contacto directo con alimentos o sustancias, y a daños oculares por luz o calor.  
+
+**Diagnóstico:**  
+La ausencia sistemática de EPP de protección personal (casco, chaleco, guantes, lentes) en la zona de trabajo representa un riesgo significativo para la integridad física de los trabajadores. La falta de protección contra impactos, calor, químicos y daños oculares es crítica en un entorno de cocina industrial.  
+
+**Recomendación Inmediata:**  
+- Implementar un protocolo de uso obligatorio de EPP en la zona de trabajo.  
+- Realizar una charla de 5 minutos con los trabajadores para explicar la importancia de los EPP y cómo se deben usar.  
+- Verificar el cumplimiento de EPP en","Se observan 6 personas: 6 sin casco de seguridad; 5 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad. Nivel de riesgo: alto. Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-4474047.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**
+
+**Fecha:** [Insertar fecha actual]  
+**Hora:** [Insertar hora actual]  
+**Lugar:** [Insertar ubicación específica, si aplica]  
+**Observador:** [Nombre del supervisor o responsable de SST]  
+**Documento:** Borrador – Aprobación requerida por supervisor
+
+---
+
+**Descripción de la escena:**  
+La imagen muestra a una persona sentada en un entorno de oficina o área de trabajo administrativo. La persona está utilizando un dispositivo digital (tablet o laptop) y parece estar realizando tareas de oficina o de análisis. No se observa actividad de campo ni elementos de trabajo en entorno industrial.
+
+---
+
+**EPP FALTANTE (según detección YOLO y contexto visual):**
+
+- **Casco:** No se observa casco.  
+- **Chaleco:** No se observa chaleco.  
+- **Guantes:** No se observa guantes.  
+- **Lentes:** No se observa lentes de protección.
+
+---
+
+**Valoración del riesgo:**  
+**Riesgo: Alto**  
+*Justificación:* Aunque el entorno no es de trabajo en campo, la ausencia de EPP en una persona que podría estar realizando tareas de oficina no es inusual. Sin embargo, si se considera que la persona podría estar en un entorno de trabajo que requiere protección (por ejemplo, en una oficina con riesgos de caídas, exposición a sustancias, o en un entorno de laboratorio), la ausencia de EPP representa un riesgo significativo. En este caso, no se puede determinar el riesgo con certeza sin contexto adicional.
+
+---
+
+**Diagnóstico:**  
+La persona no está equipada con EPP de seguridad. A","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-11310521.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**  
+**Fecha:** [Insertar fecha]  
+**Lugar:** Área de trabajo – Agroindustrial Costa Norte S.A.C.  
+**Observador:** [Nombre del supervisor o responsable]  
+**Supervisor de SST:** [Nombre del supervisor de SST]  
+**Duración de la observación:** 5 minutos  
+
+---
+
+**Descripción de la escena:**  
+Se observa a un trabajador en el área de construcción, junto a un vehículo compacto de tipo skid-steer (marca Bobcat). El trabajador está realizando una actividad manual cerca del vehículo, aparentemente manipulando materiales o herramientas en el suelo. El entorno es una zona de obra con muros de concreto y estructuras metálicas visibles en el fondo.
+
+---
+
+**EPP FALTANTE OBSERVADO:**  
+- **Casco:** No se observa casco en el trabajador.  
+- **Chaleco:** No se observa chaleco de protección.  
+- **Guantes:** No se observan guantes de protección.  
+- **Lentes:** No se observan lentes de protección (ni gafas de seguridad).
+
+---
+
+**Riesgo identificado:**  
+- **Riesgo de caída de objetos o material:** Alta probabilidad por la proximidad del trabajador al vehículo y al suelo.  
+- **Riesgo de lesiones por impacto o movimiento:** Alta probabilidad por la ausencia de EPP básico.  
+- **Riesgo de exposición a elementos de obra:** Alta probabilidad por la ausencia de protección contra elementos de construcción.
+
+---
+
+**Diagnóstico:**  
+El trabajador no presenta el uso de EPP básico, lo cual representa un riesgo significativo para su seguridad. La ausencia de casco, ch","REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-5835327.jpg,"**ACTA DE OBSERVACIÓN DE SST**  
+**Fecha:** [Insertar fecha]  
+**Hora:** [Insertar hora]  
+**Lugar:** [Insertar ubicación específica, ej. Área de transporte interno / Zona de acceso al depósito]  
+**Observador:** [Nombre del supervisor o responsable de SST]  
+**Documento:** Borrador – Aprobación requerida por supervisor
+
+---
+
+**Descripción de la situación:**  
+Se observó a un trabajador en un vehículo amarillo, con la cabeza y el torso visibles desde la ventana. El trabajador no lleva casco de seguridad. Lleva puesta una mascarilla y lentes de protección. No se observa chaleco reflectivo ni guantes de protección. El vehículo parece estar en movimiento o estacionado en un área de acceso.
+
+**EPP faltante:**  
+- Casco de seguridad: **Faltante** (no se observa en la persona).  
+- Chaleco reflectivo: **Faltante** (no se observa).  
+- Guantes de protección: **Faltante** (no se observa).  
+- Lentes de protección: **Presente** (se observa).
+
+**Riesgo evaluado:**  
+- **Riesgo de caída o accidente en movimiento:** Alta (por ausencia de casco).  
+- **Riesgo de exposición a elementos peligrosos:** Medio (por ausencia de chaleco y guantes).  
+- **Riesgo de visibilidad:** Alto (por ausencia de chaleco reflectivo en entorno con tráfico o movilidad).  
+- **Riesgo de lesiones por contacto directo:** Medio (por ausencia de guantes).
+
+**Diagnóstico:**  
+La ausencia de casco de seguridad representa un riesgo significativo en entorn","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-7014258.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**  
+**Fecha:** [Insertar fecha]  
+**Lugar:** [Insertar ubicación o área de trabajo]  
+**Observador:** [Nombre del supervisor o responsable]  
+**Documento:** Borrador – Aprobación requerida por supervisor de SST  
+
+---
+
+**Descripción de la observación:**  
+Se observó a una persona en un entorno no industrial, sentada en el suelo sobre una alfombra, utilizando un laptop. No se observa actividad de trabajo en el contexto de la imagen.  
+
+**EPP faltante identificado:**  
+- **Guantes de protección** → **Faltantes** (confirmado por detección YOLO).  
+- **Casco de seguridad** → **No presente** (confirmado por detección YOLO).  
+- **Chaleco reflectivo** → **No presente** (confirmado por detección YOLO).  
+- **Lentes de seguridad** → **No presentes** (confirmado por detección YOLO).  
+
+**Valoración del riesgo:**  
+- **Riesgo alto** (por la ausencia de EPP en un entorno que podría implicar exposición a riesgos físicos o químicos, aunque no se observa actividad específica).  
+- **Nota:** La ausencia de EPP en un entorno no industrial no implica riesgo inmediato, pero se considera una condición de riesgo alto por la posibilidad de que la persona esté en un entorno de trabajo no controlado o que no se cumpla con las normas de protección personal.  
+
+**Diagnóstico:**  
+La persona no está realizando una actividad de trabajo en el contexto de la imagen, por lo tanto, no se puede evaluar el riesgo de forma específica. Sin","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección.
+Nivel de riesgo: bajo.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-8961126.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**  
+**Fecha:** [Insertar fecha]  
+**Lugar:** Área de trabajo – Agroindustrial Costa Norte S.A.C.  
+**Observador:** [Nombre del supervisor o responsable]  
+**Revisión:** Supervisor de SST  
+
+---
+
+**Descripción de la observación:**  
+Se observó a un trabajador en el área de trabajo, vestido con uniforme de seguridad, en posición de vigilancia o supervisión.  
+
+**EPP faltante identificado:**  
+- **Guantes de protección:** No se observan guantes en la mano del trabajador.  
+- **Lentes de seguridad:** No se observa protección ocular (lentes o gafas de seguridad).  
+
+**Riesgo evaluado:**  
+- **Riesgo de exposición a objetos en movimiento o impactos:** Alta probabilidad de lesión por contacto directo con materiales o herramientas en movimiento, dado la ausencia de guantes.  
+- **Riesgo de lesión ocular:** Alta probabilidad de lesión por partículas, polvo, líquidos o impactos, dado la ausencia de lentes de seguridad.  
+
+**Diagnóstico:**  
+El trabajador no cumple con los requisitos de EPP establecidos para la zona de trabajo, lo cual incrementa significativamente el riesgo de lesiones por contacto directo con objetos en movimiento y por exposición a agentes peligrosos.  
+
+**Acciones recomendadas:**  
+1. **Inmediato:** Asegurar que el trabajador use guantes de protección y lentes de seguridad antes de realizar actividades en la zona.  
+2. **Revisión de protocolos:** Verificar que el procedimiento de uso de EPP esté claramente definido y que se realice una revisión de","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: medio.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-8985615.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**  
+**Fecha:** [Insertar fecha]  
+**Hora:** [Insertar hora]  
+**Lugar:** Área de trabajo – [Insertar nombre del área, ej. “Zona de mantenimiento de vehículos”]  
+**Observador:** [Nombre del supervisor o responsable de SST]  
+**Revisión por:** Supervisor de SST – Agroindustrial Costa Norte S.A.C.  
+
+---
+
+**DESCRIPCIÓN DE LA OBSERVACIÓN:**  
+Se observó a un trabajador en el área de mantenimiento de vehículos, realizando tareas bajo el vehículo. El trabajador está vestido con uniforme azul y utiliza guantes de protección. No se observa uso de casco, chaleco reflectivo ni lentes de seguridad.  
+
+**EQUIPAMIENTO DE PROTECCIÓN PERSONAL (EPP) FALTANTE:**  
+- Casco de seguridad: **No utilizado**  
+- Chaleco reflectivo: **No utilizado**  
+- Guantes: **Utilizados** (confirmado por la imagen)  
+- Lentes de seguridad: **No utilizados**  
+
+**RIESGO IDENTIFICADO:**  
+El trabajador opera bajo el vehículo, lo cual representa un riesgo de caída de objetos, impactos mecánicos o exposición a elementos peligrosos. La ausencia de casco y lentes de seguridad aumenta el riesgo de lesiones por impacto directo o daño ocular. La ausencia de chaleco reflectivo representa un riesgo de no ser visible en entornos con tráfico o movilidad de vehículos.  
+
+**NIVEL DE RIESGO:** **ALTO**  
+*(Justificación: Trabajo en altura bajo vehículo, sin protección de cabeza ni visión protegida, sin visibilidad del trabaj","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-7483035.jpg,"**ACTA DE OBSERVACIÓN DE SST**  
+**Fecha:** [Insertar fecha]  
+**Hora:** [Insertar hora]  
+**Lugar:** [Insertar ubicación específica]  
+**Observador:** [Nombre del supervisor o responsable]  
+**Revisión por:** [Nombre del supervisor de SST]  
+
+---
+
+**Descripción de la situación:**  
+Se observa a un trabajador en el área de trabajo. El trabajador no lleva casco de seguridad. No se observa uso de chaleco reflectivo, guantes de protección ni lentes de seguridad.  
+
+**EPP faltante identificado:**  
+- Casco de seguridad (faltante)  
+- Chaleco reflectivo (faltante)  
+- Guantes de protección (faltante)  
+- Lentes de seguridad (faltante)  
+
+**Riesgo evaluado:**  
+El trabajador no cumple con los requisitos de EPP para la zona de trabajo, lo que aumenta significativamente el riesgo de lesiones por impacto, caídas, exposición a materiales peligrosos o daño ocular.  
+
+**Diagnóstico:**  
+La ausencia de EPP representa un riesgo alto para la seguridad del trabajador y del entorno. Se recomienda la implementación inmediata de los EPP requeridos y la capacitación sobre su uso.  
+
+**Acciones recomendadas:**  
+1. Asegurar que el trabajador use los EPP correspondientes antes de iniciar cualquier actividad.  
+2. Realizar una charla de 5 minutos con el trabajador sobre los riesgos y el uso correcto de los EPP.  
+3. Verificar el cumplimiento de EPP en las siguientes observaciones.  
+
+**Observaciones adicionales:**  
+No se observa evidencia de uso de EPP en el entorno, lo que sugiere una falta de","REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-8376148.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**
+
+**Fecha:** [Insertar fecha actual]  
+**Hora:** [Insertar hora]  
+**Lugar:** [Insertar ubicación específica, si aplica]  
+**Observador:** [Nombre del supervisor o responsable de SST]  
+**Documento:** Acta de Observación – SST
+
+---
+
+**Descripción de la escena:**
+
+Se observa a un profesional (identificado como personal de SST o médico) en un entorno de oficina o área de análisis, utilizando un dispositivo digital (tablet) para revisar imágenes médicas o radiológicas. El profesional está sentado frente a un ordenador portátil y sostiene un lápiz o stylus para interactuar con la pantalla. No se observa actividad de trabajo en el entorno físico, sino una actividad de análisis o evaluación.
+
+---
+
+**EPP FALTANTE (según detección YOLO y contexto visual):**
+
+- **Casco:** No se observa casco.  
+- **Chaleco:** No se observa chaleco.  
+- **Guantes:** No se observa guantes.  
+- **Lentes:** No se observa lentes de protección.
+
+**Nota:** El profesional en la imagen no está en un entorno de trabajo con riesgos físicos o químicos típicos de la industria agroindustrial. Por lo tanto, la ausencia de EPP no representa un riesgo operativo en el contexto de la actividad observada. Sin embargo, se considera que el personal en entornos de SST debe mantener su equipamiento de protección adecuado en caso de interacción con materiales o equipos.
+
+---
+
+**Valoración del riesgo:**
+
+- **Riesgo de exposición a agentes biológicos o radiológicos:** No aplica en este contexto.  
+-","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-4620609.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**
+
+**Fecha:** [Insertar fecha]  
+**Hora:** [Insertar hora]  
+**Lugar:** [Insertar ubicación específica]  
+**Observador:** [Nombre del supervisor o responsable]  
+**Documento:** Borrador – Aprobación requerida por supervisor de SST
+
+---
+
+**Descripción de la escena:**  
+Imagen de una persona en entorno no industrial, vestida con una prenda de color blanco, sin evidencia de EPP en la foto. No se observa casco, chaleco, guantes ni lentes.
+
+**Detecciones YOLO (basadas en la imagen):**  
+- 1 persona  
+- 0 casco  
+- 0 chaleco  
+- 1 guante (no visible o no detectado)  
+- 0 lentes  
+
+**Evaluación del riesgo:**  
+Riesgo alto. La persona no lleva EPP, lo cual implica exposición a riesgos no identificados en el entorno. Aunque no se observa actividad específica, la ausencia de EPP en un entorno de trabajo sugiere una falta de cumplimiento de normas de seguridad.
+
+**Diagnóstico:**  
+La persona no está equipada con EPP básico (casco, chaleco, guantes, lentes), lo cual representa un riesgo significativo para su seguridad en el entorno de trabajo. No se puede determinar el tipo de riesgo específico sin contexto adicional, pero se asume riesgo de lesión por exposición a elementos peligrosos, caídas, impactos, etc.
+
+**Acciones recomendadas:**  
+1. Verificar el contexto de trabajo y el tipo de actividad que se realiza.  
+2. Asegurar que la persona esté equipada con EPP adecuado para","ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,acta,proyecto_epp\datos_locales\escenas\pexels-photo-6720533.jpg,"**ACTA DE OBSERVACIÓN – SEGURIDAD Y SALUD EN EL TRABAJO**  
+**Fecha:** [Insertar fecha]  
+**Hora:** [Insertar hora]  
+**Lugar:** Área de trabajo – Agroindustrial Costa Norte S.A.C.  
+**Observador:** [Nombre del supervisor o responsable]  
+**Revisión por:** Supervisor de SST  
+
+---
+
+**DESCRIPCIÓN DE LA OBSERVACIÓN**
+
+Se observó a un trabajador en el área de trabajo, con la siguiente vestimenta y equipamiento:
+
+- **Casco de seguridad:** **FALTO** (el trabajador no lleva casco de seguridad).
+- **Chaleco reflectivo:** **FALTO** (el trabajador no lleva chaleco reflectivo).
+- **Guantes de protección:** **FALTO** (el trabajador no lleva guantes de protección).
+- **Lentes de seguridad:** **FALTO** (el trabajador no lleva lentes de seguridad).
+
+**ANÁLISIS DEL RIESGO**
+
+El trabajador se encuentra en un entorno de trabajo que implica riesgos de impacto mecánico, exposición a elementos en movimiento, y riesgos de visibilidad reducida. La ausencia de EPP críticos (casco, chaleco, lentes) representa un riesgo alto de lesiones por impacto, exposición a objetos en movimiento, y accidentes por falta de visibilidad.
+
+**DIAGNÓSTICO**
+
+El trabajador no cumple con los requisitos de EPP establecidos en el área de trabajo. La ausencia de casco, chaleco y lentes representa un riesgo significativo de lesiones por impacto, exposición a elementos en movimiento y accidentes por falta de visibilidad. La ausencia de guantes también representa un riesgo de lesiones por contacto directo con","REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-12741849.jpg,"**Charla de 5 minutos – Supervisor de SST**
+
+**Tema:** Evaluación de EPP en área de trabajo – Observación de personal en zona de procesamiento
+
+**Fecha:** [Insertar fecha actual]  
+**Lugar:** Área de trabajo – [Insertar nombre de la zona o línea de producción]  
+**Observador:** [Tu nombre o cargo]  
+**Supervisor de SST:** [Nombre del supervisor]
+
+---
+
+**1. Descripción de la situación observada**
+
+En la imagen, se observan dos personas trabajando en una estación de procesamiento, con el foco en el uso de equipos de protección personal (EPP). Ambos trabajadores están vestidos con uniformes blancos y gorras blancas, lo cual es un indicador de normas de vestimenta en la planta. Sin embargo, al revisar los EPP requeridos, se identifican los siguientes fallos:
+
+- **Casco de seguridad:** Ambos trabajadores **no llevan casco de seguridad**.  
+- **Chaleco reflectivo:** Ambos trabajadores **no llevan chaleco reflectivo**.  
+- **Guantes de protección:** Ambos trabajadores **no llevan guantes de protección**.  
+- **Lentes de seguridad:** El trabajador que está frente al ordenador **no lleva lentes de seguridad**, mientras que el otro, que está detrás, **no se puede determinar si lleva o no** (no se observa claramente).
+
+**2. Riesgos identificados**
+
+- **Riesgo de caídas o impactos:** La ausencia de casco de seguridad en un entorno donde se manipulan equipos, materiales o se realizan tareas de montaje o ajuste, representa un riesgo de lesiones por impacto o caídas.  
+- **Riesgo de exposición a elementos pelig","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-6231994.jpg,"**Charla de Seguridad – Mañana**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** Área de trabajo [Insertar ubicación]  
+**Duración:** 5 minutos  
+**Supervisor de SST:** [Nombre del supervisor]  
+**Asistente de Seguridad:** [Tu nombre]
+
+---
+
+**Tema:** Revisión de EPP faltante en área de trabajo
+
+**Observación visual:**
+
+En la imagen, se observa a dos personas en un entorno de trabajo con plantas y materiales orgánicos. Ambas personas **no llevan casco de seguridad**, **no llevan chaleco reflectivo**, **no llevan guantes de protección** y **no llevan lentes de seguridad**.
+
+**Riesgo identificado:**
+
+- **Riesgo alto:** Exposición a caídas, impactos, manipulación de materiales con riesgo de lesión, y exposición a elementos biológicos o químicos sin protección.
+- **Riesgo de lesiones:** Posible lesión por contacto directo con plantas, materiales o herramientas no visibles en la imagen, y riesgo de lesión por caída de objetos o materiales.
+- **Riesgo de exposición:** Exposición a sustancias biológicas o químicas sin protección adecuada.
+
+**Diagnóstico:**
+
+La ausencia de EPP en el área de trabajo representa un riesgo significativo para la salud y seguridad de los trabajadores. La falta de protección básica puede llevar a lesiones graves, especialmente en entornos con materiales orgánicos o peligrosos.
+
+**Acciones recomendadas:**
+
+1. **Revisión inmediata:** Verificar el uso de EPP en todos los trabajadores en el área.
+2. **Revisión de protocolos:** Asegurar que los trabajadores estén informados sobre","Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-7651745.jpg,"**Charla de 5 minutos – Inicio del Turno**
+
+**Tema:** Revisión de EPP y Riesgos de Trabajo
+
+**Supervisor de SST:**
+
+Buenos días, compañeros. Antes de comenzar el turno, quiero hacer una breve charla sobre el cumplimiento de los Equipos de Protección Personal (EPP) que están siendo omitidos en el área de trabajo.
+
+En la última revisión de seguridad, se identificó que dos de ustedes no llevan casco de seguridad, uno no lleva chaleco reflectivo, y ambos no tienen guantes de protección. Además, ambas personas no usan lentes de seguridad.
+
+Esto no es solo un detalle, es un riesgo. Sin casco, no hay protección contra caídas, impactos o accidentes en altura. Sin chaleco, no hay visibilidad en entornos con tráfico o en zonas de alta actividad. Sin guantes, se aumenta el riesgo de lesiones por contacto con materiales agresivos o fríos. Y sin lentes, se corre el riesgo de daños oculares por partículas, luz intensa o productos químicos.
+
+Este tipo de omisión no es casual. Es un indicador de que no se ha revisado el checklist de EPP antes de entrar al área de trabajo. Y eso puede costarle la vida o la salud a alguien.
+
+¿Alguna pregunta? ¿Alguna observación? ¿Alguna sugerencia para mejorar la cultura de seguridad?
+
+Gracias. Vamos a empezar el turno con responsabilidad y cuidado.
+
+---
+
+*Nota: Este documento es un borrador. El supervisor debe revisar y aprobar el contenido antes de su uso.*","Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-7156468.jpg,"**Charla de 5 minutos – Inicio del Turno**
+
+**Asunto:** Revisión de EPP y Riesgos en Área de Trabajo
+
+**Fecha:** [Insertar Fecha]  
+**Hora:** [Insertar Hora]  
+**Lugar:** [Insertar Lugar – Ej: Invernadero de Tulipanes, Sector A]  
+**Supervisor de SST:** [Nombre del Supervisor]  
+**Observador:** [Tu Nombre / Cargo]
+
+---
+
+**1. Presentación del Contexto**
+
+Hoy, al iniciar el turno, observamos a dos trabajadores en la zona de cultivo de tulipanes. Ambos están realizando tareas de cuidado de plantas, con el uso de herramientas como la regadera y el cesto de flores. Sin embargo, al revisar su equipamiento de protección personal (EPP), identificamos una situación de riesgo que requiere atención inmediata.
+
+---
+
+**2. Falta Detectada**
+
+- **Casco de seguridad:** Ambos trabajadores no llevan casco de seguridad.  
+- **Chaleco reflectivo:** Ambos no llevan chaleco reflectivo.  
+- **Guantes de protección:** Ambos no llevan guantes de protección.  
+- **Lentes de seguridad:** Ambos no llevan lentes de seguridad.
+
+---
+
+**3. Riesgo Evaluado**
+
+La ausencia de estos EPP representa un riesgo alto de lesiones por impacto, deslizamiento, exposición a partículas, y riesgo de accidentes en entornos con alta actividad humana y movilidad. Además, en un entorno de invernadero, el riesgo de exposición a sustancias químicas o al sol directo también se incrementa.
+
+---
+
+**4. Acción Recomendada**
+
+- **Revisión de EPP:** Asegurar que todos los","Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-6322359.jpg,"**Charla de Seguridad – Mañana**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** [Insertar lugar]  
+**Supervisor de SST:** [Nombre del supervisor]  
+**Duración:** 5 minutos
+
+---
+
+**Tema:** Revisión de EPP faltantes en el área de trabajo
+
+**Observación:**
+
+En la imagen, se observa a tres personas en un entorno de trabajo que parece ser de diseño o planificación, con materiales de color y documentos sobre la mesa. No se observa el uso de EPP en ninguno de los tres individuos.
+
+**EPP faltantes:**
+
+- **Casco de seguridad:** Todos los trabajadores están sin casco.
+- **Chaleco reflectivo:** Todos los trabajadores están sin chaleco.
+- **Guantes de protección:** Todos los trabajadores están sin guantes.
+- **Lentes de seguridad:** Solo el trabajador de la derecha (con sombrero) no lleva lentes de seguridad. El trabajador de la izquierda y el de fondo no los llevan.
+
+**Riesgo evaluado:**
+
+El riesgo es alto, ya que se observa la ausencia de EPP en un entorno que podría presentar riesgos de caídas, impactos, exposición a materiales peligrosos o riesgos de visión.
+
+**Diagnóstico:**
+
+La falta de uso de EPP en este entorno indica una falta de conciencia o de protocolos de seguridad. Es importante que todos los trabajadores estén conscientes de los riesgos y de la necesidad de usar EPP para protegerse.
+
+**Acciones recomendadas:**
+
+1. **Revisión de protocolos de seguridad:** Verificar que todos los trabajadores estén actualizados sobre los EPP requeridos en su área de trabajo.
+2. **Revisión de la capacitación:**","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 3 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-5196827.jpg,"**Charla de Seguridad – Borrador para Supervisor de SST**
+
+**Fecha:** [Insertar fecha]  
+**Lugar:** [Insertar lugar de la charla]  
+**Duración:** 5 minutos
+
+---
+
+**Tema:** Revisión de EPP faltante en área de trabajo
+
+**Observación:**  
+En la imagen, se observa a una persona en un entorno de oficina, no en zona de trabajo con riesgos físicos. Sin embargo, según los datos de detección YOLO, se identifican 3 EPP faltantes: **casco, chaleco, guantes**. Además, se detecta la ausencia de **lentes de seguridad**.
+
+**Diagnóstico:**  
+Aunque la persona no está en zona de trabajo, el análisis de la imagen sugiere que se está evaluando un entorno de oficina, donde no se requiere EPP. Sin embargo, si se considera que la persona podría estar en un entorno de trabajo con riesgos (por ejemplo, en una zona de almacenamiento, manipulación de materiales o en una zona de producción), la ausencia de EPP representa un riesgo alto.
+
+**Riesgo:**  
+- **Casco:** Ausencia en entornos con riesgo de caídas, impactos o objetos en movimiento.  
+- **Chaleco:** Ausencia en zonas con riesgo de impacto, exposición a radiación o necesidad de visibilidad.  
+- **Guantes:** Ausencia en zonas con riesgos de contacto con materiales peligrosos, químicos o mecánicos.  
+- **Lentes:** Ausencia en zonas con riesgos de proyección de partículas, líquidos o materiales en suspensión.
+
+**Acciones recomendadas:**  
+1. Revisar el entorno de trabajo","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-5327866.jpg,"**Charla de 5 minutos – Supervisor de SST**
+
+**Asunto:** Observación de EPP faltante en área de trabajo
+
+**Fecha:** [Insertar fecha]
+
+**Lugar:** [Insertar ubicación específica]
+
+---
+
+**1. Descripción de la situación observada:**
+
+Se observa a dos personas en un área de trabajo, posiblemente de entrada o salida de un edificio. Ambas personas están vestidas con uniformes de trabajo, pero **no se observa el uso de casco, chaleco, guantes ni lentes de protección**. 
+
+- **Persona 1:** Viste uniforme gris, gorra y mascarilla, pero no lleva casco, chaleco ni guantes.
+- **Persona 2:** Viste bata blanca, gorro y mascarilla rosa, pero tampoco lleva casco, chaleco ni guantes.
+
+**2. EPP faltante:**
+
+- **Casco:** Ambas personas no lo llevan.
+- **Chaleco:** Ambas personas no lo llevan.
+- **Guantes:** Ambas personas no lo llevan.
+- **Lentes:** Ambas personas no lo llevan.
+
+**3. Riesgo evaluado:**
+
+El riesgo asociado a la ausencia de estos EPP es **alto**, ya que:
+
+- **Casco:** No protege contra caídas, impactos o objetos en movimiento.
+- **Chaleco:** No ofrece protección contra impactos, calor o riesgos de visibilidad.
+- **Guantes:** No protegen contra contacto con sustancias químicas, calor o objetos punzantes.
+- **Lentes:** No protegen contra partículas, líquidos o radiación.
+
+**4. Diagnóstico:**
+
+La ausencia de EPP en este área de trabajo indica un **desconocimiento o","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-8942119.jpg,"**Charla de 5 minutos – Supervisor de SST**
+
+**Tema:** Evaluación de EPP faltante en el área de trabajo
+
+**Fecha:** [Insertar fecha actual]  
+**Lugar:** [Insertar ubicación específica]  
+**Duración:** 5 minutos
+
+---
+
+**1. Presentación del caso (0:00 - 0:45)**
+
+Estimado equipo,
+
+Hoy nos enfocamos en una observación crítica en el área de trabajo. En la imagen que compartimos, se observa a un profesional en un entorno que parece ser de atención médica o de emergencia, con uniforme y equipo de trabajo. Sin embargo, **no se observa el uso de ningún EPP de protección personal**.
+
+**2. Diagnóstico de riesgos (0:45 - 3:00)**
+
+Aunque el entorno es claramente de salud, **la ausencia de EPP es un riesgo significativo**. Según los datos de detección, el profesional:
+
+- **No lleva casco de seguridad** → riesgo de lesiones por impacto o caídas en entornos con peligros mecánicos.
+- **No lleva chaleco reflectivo** → riesgo de accidentes en entornos con baja visibilidad o en zonas de alta tránsito.
+- **No lleva guantes de protección** → riesgo de contacto directo con sustancias químicas, biológicas o materiales peligrosos.
+- **No lleva lentes de seguridad** → riesgo de lesiones oculares por partículas, líquidos o impactos.
+
+**3. Valoración del riesgo (3:00 - 4:00)**
+
+El riesgo asociado a esta situación es **alto**, ya que se combinan múltiples fuentes de","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-7688159.jpg,"**Charla de 5 minutos – Supervisor de SST**
+
+**Tema:** Evaluación de EPP en entornos de trabajo
+
+**Fecha:** [Insertar fecha]
+
+**Lugar:** [Insertar lugar]
+
+**Duración:** 5 minutos
+
+---
+
+**1. Introducción (1 minuto)**
+
+Buenas tardes, equipo.
+
+Hoy nos enfocamos en una observación clave que, aunque no es de tipo de obra, nos permite reflexionar sobre la importancia de los Equipos de Protección Personal (EPP) en cualquier entorno de trabajo. Aunque esta imagen no muestra un área de producción, sí refleja un comportamiento común en entornos de oficina o reuniones: la falta de uso de EPP.
+
+---
+
+**2. Observación y diagnóstico (2 minutos)**
+
+En la imagen, se observa a 4 personas en un entorno de reunión o colaboración. Según el análisis, se detectan:
+
+- **1 persona sin casco de seguridad** → Aunque no es un entorno de obra, el casco es un EPP de protección en entornos con riesgos de caídas, impactos o movimientos de maquinaria.
+- **0 personas sin chaleco reflectivo** → Bien, no hay riesgo de visibilidad en este entorno, pero es un indicador de que no se está evaluando el riesgo de visibilidad en entornos de trabajo.
+- **3 personas sin guantes de protección** → Esto es un punto crítico. En entornos de oficina, los guantes pueden ser necesarios para proteger contra sustancias químicas, alimentos, o incluso para evitar lesiones por contacto con objetos.
+- **2 personas sin lentes de seguridad** → Esto es un riesgo importante. En entornos de oficina, aunque no se vea, el ries","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,charla,proyecto_epp\datos_locales\escenas\pexels-photo-5973970.jpg,"**Charla de 5 minutos – Supervisor de SST**
+
+**Tema: Uso de EPP en el área de trabajo**
+
+Buenas tardes, equipo.
+
+Hoy quiero compartir con ustedes una observación clave que realizamos en el área de trabajo. En la imagen que compartimos, se observa a un operario en pleno proceso de trabajo, pero **no está utilizando el EPP requerido**.
+
+**Especificaciones observadas:**
+- **Casco de seguridad**: No está usando casco. Esto es un punto crítico, ya que en áreas de trabajo con materiales o herramientas que pueden generar impactos, el casco es un elemento de protección esencial.
+- **Chaleco reflectivo**: No está usando chaleco. En entornos donde hay riesgo de accidentes por visibilidad reducida o en áreas con tráfico de personas, el chaleco es indispensable.
+- **Guantes de protección**: No está usando guantes. Esto puede ser peligroso si el trabajo implica manejo de materiales cortantes, químicos o fríos.
+- **Lentes de protección**: No está usando lentes. En áreas con riesgo de proyección de partículas, polvo o materiales en suspensión, los lentes son un requisito obligatorio.
+
+**Riesgo evaluado:**
+El riesgo asociado a esta situación es **alto**. La ausencia de EPP puede provocar lesiones graves, como cortes, impactos, o incluso lesiones oculares. Además, la falta de visibilidad y protección puede aumentar la probabilidad de accidentes por no estar “visible” en el entorno de trabajo.
+
+**Acciones recomendadas:**
+1. **Revisión de normas de SST**: Verificar que el operario esté familiarizado con los requisitos de EPP para su puesto","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-11779230.jpg,"No, no pueden iniciar labores así. El personal no está equipado con los EPP básicos de seguridad: casco, chaleco, guantes y lentes. Esto representa un riesgo alto de lesiones por impacto, cortes, abrasiones, salpicaduras y atropellos. Se requiere la provisión inmediata de los EPP antes de que se pueda continuar con las labores.",No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-10676692.jpg,"No se observa ningún EPP en la imagen. El análisis de la fotografía no muestra la presencia de casco, chaleco, guantes ni lentes de seguridad en los trabajadores.",No se observa EPP con claridad en la imagen.
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7014666.jpg,1 persona no lleva guantes de protección.,"De las 1 personas visibles, 1 no llevan guantes de protección."
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7484150.jpg,"No, no pueden iniciar labores así.
+
+La ausencia de EPP (Equipo de Protección Personal) es un riesgo grave que puede provocar lesiones graves o fatales. Según el análisis, las personas no cuentan con casco, chaleco, guantes ni lentes, lo que los expone a riesgos como impactos, cortes, abrasiones y daño ocular.
+
+Se requiere que el personal se equipen con los EPP correspondientes antes de continuar con las labores. No se debe permitir el inicio de actividades hasta que se cumplan los requisitos de seguridad.",No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7220895.jpg,"No se observa ningún EPP en la imagen. El análisis de la fotografía no muestra la presencia de casco, chaleco, guantes, ni lentes de seguridad. Solo se observa a la persona manipulando un objeto, sin que se pueda confirmar el uso de ningún equipo de protección personal visible en la imagen.",No se observa EPP con claridad en la imagen.
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-3807319.jpg,1 persona no lleva chaleco reflectivo.,"De las 1 personas visibles, 1 no llevan chaleco reflectivo."
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6711646.jpg,1 persona no lleva chaleco reflectivo.,"De las 1 personas visibles, 1 no llevan chaleco reflectivo."
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6790057.jpg,"No, no pueden iniciar labores así.
+
+La ausencia de guantes de protección representa un riesgo de lesiones por cortes, abrasiones o contacto con sustancias tóxicas o irritantes. Aunque el riesgo es considerado bajo, en un entorno de trabajo con materiales de construcción o procesos manuales, el uso de guantes es una medida preventiva básica que debe cumplirse para garantizar la seguridad del trabajador.
+
+Se recomienda que el trabajador use guantes de protección adecuados antes de iniciar cualquier labor manual.",No. Proveer guantes adecuados a la tarea antes de manipular materiales.
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6195107.jpg,"Se observa un chaleco de trabajo rojo, que es un EPP de protección contra impactos y posibles accidentes en entornos industriales. No se observa casco, guantes ni lentes.",No se observa EPP con claridad en la imagen.
+base,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-17337140.jpg,"No se observa chaleco reflectivo en la persona visible. Por lo tanto, 1 persona no lleva chaleco reflectivo.","De las 1 personas visibles, 0 no llevan chaleco reflectivo."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-8736362.jpg,"Diagnóstico de seguridad
+Personas visibles: 5
+EPP faltante: 0
+Nivel de riesgo: sin observaciones
+Se observa: casco de seguridad en 5 persona(s), chaleco reflectivo en 5 persona(s), guantes de protección en 5 persona(s), lentes de seguridad en 5 persona(s).
+No se requieren acciones inmediatas. Mantener la supervisión.",Se observan 5 personas: 5 sin casco de seguridad; 5 sin chaleco reflectivo. Nivel de riesgo: alto. Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito.
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-13925900.jpg,"Diagnóstico de seguridad
+Personas visibles: 3
+EPP faltante: 3 sin casco de seguridad; 3 sin chaleco reflectivo; 2 sin guantes de protección; 2 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.","Nivel de riesgo alto. Hallazgos: 2 sin casco de seguridad; 2 sin chaleco reflectivo; 2 sin guantes de protección; 2 sin lentes de seguridad (de 3 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7219182.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin guantes de protección
+Nivel de riesgo: bajo
+Riesgos: Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales.","Se observan 1 personas: 1 sin guantes de protección. Nivel de riesgo: bajo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-4621908.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.","Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5973994.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales.","Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-586103.jpg,"Diagnóstico de seguridad
+Personas visibles: 3
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.","Diagnóstico de seguridad
+Personas visibles: 2
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 2 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-1046151.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.","Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7292895.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin guantes de protección
+Nivel de riesgo: bajo
+Riesgos: Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales.","Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin guantes de protección
+Nivel de riesgo: bajo
+Riesgos: Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5186380.jpg,"Diagnóstico de seguridad
+Personas visibles: 2
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.","Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 2 sin lentes de seguridad (de 2 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+qlora,diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-12276940.jpg,"Diagnóstico de seguridad
+Personas visibles: 5
+EPP faltante: 5 sin casco de seguridad; 5 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.","Se observan 6 personas: 6 sin casco de seguridad; 5 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad. Nivel de riesgo: alto. Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea."
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-4474047.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-11310521.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-5835327.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-7014258.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección.
+Nivel de riesgo: bajo.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección.
+Nivel de riesgo: bajo.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-8961126.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: medio.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: medio.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-8985615.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-7483035.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-8376148.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-4620609.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,acta,proyecto_epp\datos_locales\escenas\pexels-photo-6720533.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________","REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________"
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-12741849.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-6231994.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-7651745.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-7156468.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-6322359.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 3 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 3 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-5196827.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-5327866.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-8942119.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-7688159.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,charla,proyecto_epp\datos_locales\escenas\pexels-photo-5973970.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.","Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor."
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-11779230.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-10676692.jpg,No se observa EPP con claridad en la imagen.,No se observa EPP con claridad en la imagen.
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7014666.jpg,"De las 1 personas visibles, 1 no llevan guantes de protección.","De las 1 personas visibles, 1 no llevan guantes de protección."
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7484150.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7220895.jpg,No se observa EPP con claridad en la imagen.,No se observa EPP con claridad en la imagen.
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-3807319.jpg,"De las 1 personas visibles, 1 no llevan chaleco reflectivo.","De las 1 personas visibles, 1 no llevan chaleco reflectivo."
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6711646.jpg,"De las 1 personas visibles, 1 no llevan chaleco reflectivo.","De las 1 personas visibles, 1 no llevan chaleco reflectivo."
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6790057.jpg,No. Proveer guantes adecuados a la tarea antes de manipular materiales.,No. Proveer guantes adecuados a la tarea antes de manipular materiales.
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6195107.jpg,No se observa EPP con claridad en la imagen.,No se observa EPP con claridad en la imagen.
+qlora,seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-17337140.jpg,"De las 1 personas visibles, 0 no llevan chaleco reflectivo.","De las 1 personas visibles, 0 no llevan chaleco reflectivo."

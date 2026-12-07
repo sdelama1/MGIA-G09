@@ -1,0 +1,4 @@
+sistema,precision,recall,f1,json_valido_%,latencia_s
+base,0.0,0.0,0.0,65.934,7.865
+qlora,0.972,0.945,0.959,100.0,10.509
+yolo,0.964,0.945,0.954,100.0,0.025
