@@ -1,0 +1,391 @@
+﻿tarea,imagen,respuesta,correcto_revisor1,correcto_revisor2
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6231849_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7221416_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5424636_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4492079_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6914340_1.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6231737_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-8866790_2.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""no_visible"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""lentes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-14000675.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-17937671_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7675852.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.,,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-7869098.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 4 personas; 3 sin casco de seguridad; 3 sin chaleco reflectivo; 1 sin guantes de protección; 3 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6051048_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""casco"", ""chaleco"", ""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-11304529_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4918091_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5647227_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7469494_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-5846247.jpg,"Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-5061269.jpg,No se observa EPP con claridad en la imagen.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-9964624_1.jpg,"{""casco"": ""presente"", ""chaleco"": ""ausente"", ""guantes"": ""no_visible"", ""lentes"": ""no_visible"", ""faltante"": [""chaleco""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-3807695.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-13944023_1.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-8985611.jpg,"De las 1 personas visibles, 1 no llevan lentes de seguridad.",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-5648423.jpg,"ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6045378_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-684387.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin guantes de protección.
+Nivel de riesgo: bajo.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-12899160.jpg,"De las 2 personas visibles, 0 no llevan guantes de protección.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5974344_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5324889_2.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""no_visible"", ""lentes"": ""no_visible"", ""faltante"": [""casco"", ""chaleco""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-12956302_1.jpg,"{""casco"": ""presente"", ""chaleco"": ""presente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""guantes"", ""lentes""]}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-6350926.jpg,"ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 2 personas; 2 sin casco de seguridad; 2 sin chaleco reflectivo; 2 sin guantes de protección; 2 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-12998380.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-10871621_5.jpg,"{""casco"": ""presente"", ""chaleco"": ""presente"", ""guantes"": ""no_visible"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3858814_4.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-14013157_1.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7578702.jpg,"Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5684444_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""presente"", ""faltante"": [""casco"", ""chaleco"", ""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3201718_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-4195342.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7643788_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""presente"", ""faltante"": [""casco"", ""chaleco"", ""guantes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7578251.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-8817835.jpg,"Nivel de riesgo alto. Hallazgos: 2 sin casco de seguridad; 2 sin chaleco reflectivo; 2 sin lentes de seguridad (de 2 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer lentes de seguridad antes de continuar con la tarea.",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-4226219.jpg,"De las 1 personas visibles, 0 no llevan chaleco reflectivo.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7020293_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4962795_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-3975668.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-4473491.jpg,"Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4559614_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-13159717.jpg,"Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3810788_2.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""guantes"", ""lentes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-8820996.jpg,"De las 1 personas visibles, 1 no llevan casco de seguridad.",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5239790.jpg,"Se observan 1 personas: 1 sin guantes de protección. Nivel de riesgo: bajo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales.",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7788723.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6720541.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5973886_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5239780_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6340702_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6713015_3.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4492497_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4487420_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7793730_4.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""no_visible"", ""lentes"": ""ausente"", ""faltante"": [""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6914340_2.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""presente"", ""faltante"": [""casco"", ""chaleco"", ""guantes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-13083789.jpg,Se observan 2 personas. No se identifica EPP faltante en lo visible. Nivel de riesgo: sin observaciones. Mantener la supervisión habitual.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4353575_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-8961704.jpg,"ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 2 personas; 2 sin casco de seguridad; 2 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7075020.jpg,"Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-8293645_0.jpg,"{""casco"": ""presente"", ""chaleco"": ""presente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-9951142.jpg,Diagnóstico: sin observaciones. Las 2 personas visibles portan el EPP que puede verificarse en la foto.,,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-8192249.jpg,"Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin guantes de protección; 1 sin lentes de seguridad (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7480450_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7674867_4.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""no_visible"", ""lentes"": ""ausente"", ""faltante"": [""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-8821557_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""presente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""lentes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-18548764.jpg,No. Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5974239_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-12899199.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4219108_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5422490_0.jpg,"{""casco"": ""presente"", ""chaleco"": ""presente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""guantes"", ""lentes""]}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-2670327.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 2 personas; 2 sin casco de seguridad; 2 sin chaleco reflectivo; 1 sin guantes de protección; 2 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-10375946.jpg,"Se observan 3 personas: 3 sin casco de seguridad; 2 sin guantes de protección; 2 sin lentes de seguridad. Nivel de riesgo: alto. Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6195275_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-5720973.jpg,No se observa EPP con claridad en la imagen.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-9870231_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5974056.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7019259_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5953727_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-13668359_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-3855219.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-7651552.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 2 personas; 1 sin casco de seguridad; 2 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6177617_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-12903169_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6790029_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-4488655.jpg,Se observa: lentes de seguridad en 1 persona(s).,,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-4350205.jpg,"Diagnóstico de seguridad
+Personas visibles: 1
+EPP faltante: 1 sin guantes de protección
+Nivel de riesgo: bajo
+Riesgos: Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3856037_3.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""no_visible"", ""lentes"": ""ausente"", ""faltante"": [""lentes""]}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-1267312.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-4962790.jpg,"REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-8961260.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 2 personas; 2 sin guantes de protección; 2 sin lentes de seguridad.
+Nivel de riesgo: medio.
+Medida correctiva: Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-12911175_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3873740_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4491866_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-3932730.jpg,"De las 1 personas visibles, 1 no llevan casco de seguridad.",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-4348199.jpg,No. Proveer guantes adecuados a la tarea antes de manipular materiales.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-175760_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-4626457.jpg,"De las 1 personas visibles, 1 no llevan guantes de protección.",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-3818555.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-7690094.jpg,No se observa EPP con claridad en la imagen.,,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-668137.jpg,"REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 9 personas; 7 sin casco de seguridad; 4 sin chaleco reflectivo; 3 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-668137.jpg,"Diagnóstico de seguridad
+Personas visibles: 9
+EPP faltante: 7 sin casco de seguridad; 4 sin chaleco reflectivo; 3 sin guantes de protección; 1 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-8961394_0.jpg,"{""casco"": ""presente"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""presente"", ""faltante"": []}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7648240_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""casco"", ""guantes""]}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-9077353.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-7006695.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso de los guantes de protección
+1. Objetivo: reforzar el uso de los guantes de protección.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin guantes de protección.
+3. Riesgo: sin guantes de protección hay riesgo de cortes, abrasiones y contacto con sustancias en las manos.
+4. Uso correcto: elegir el tipo adecuado a la tarea, revisar que no tengan cortes y retirarlos sin tocar la piel con la cara externa.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5686080_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7682352_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6711654_1.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5230980_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6713006_8.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-7579190.jpg,"ACTA DE OBSERVACIÓN DE SEGURIDAD Y SALUD EN EL TRABAJO
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 2 personas; 2 sin casco de seguridad; 2 sin chaleco reflectivo; 2 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6205576.jpg,No. Proveer guantes adecuados a la tarea antes de manipular materiales.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-8547653_2.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""casco"", ""guantes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5835468.jpg,"Nivel de riesgo bajo. Hallazgos: 1 sin guantes de protección (de 1 personas visibles). Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Qué hacer ahora: Proveer guantes adecuados a la tarea antes de manipular materiales.",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-9870141.jpg,"Diagnóstico de seguridad
+Personas visibles: 3
+EPP faltante: 3 sin casco de seguridad; 2 sin chaleco reflectivo; 3 sin guantes de protección; 2 sin lentes de seguridad
+Nivel de riesgo: alto
+Riesgos: Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos.
+Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-4219654.jpg,"De las 2 personas visibles, 2 no llevan guantes de protección.",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-3846033.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-5726789.jpg,"Charla de 5 minutos: El casco de seguridad te protege
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-9462667_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-5768284.jpg,No. Proveer guantes adecuados a la tarea antes de manipular materiales.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5835592_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""no_visible"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-6851275_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-6790066.jpg,"Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-8067824_1.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-4421547.jpg,Nivel de riesgo alto. Hallazgos: 1 sin casco de seguridad; 1 sin chaleco reflectivo (de 1 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito.,,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7674862_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-5726785.jpg,"Se observan 1 personas: 1 sin casco de seguridad; 1 sin guantes de protección. Nivel de riesgo: alto. Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Acciones inmediatas: Detener la tarea del personal sin casco hasta que se lo coloque. Proveer guantes adecuados a la tarea antes de manipular materiales.",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-12911185.jpg,"REGISTRO DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7469495_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+acta,proyecto_epp\datos_locales\escenas\pexels-photo-5668769.jpg,"ACTA DE OBSERVACIÓN DE SST
+Empresa: Agroindustrial Costa Norte S.A.C.
+Fecha: [completar]
+Área: [completar]
+Hallazgo: en la fotografía se observan 1 personas; 1 sin casco de seguridad; 1 sin chaleco reflectivo; 1 sin guantes de protección; 1 sin lentes de seguridad.
+Nivel de riesgo: alto.
+Medida correctiva: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.
+Base: obligación de uso de EPP según la Ley N.º 29783 y su reglamento.
+Observación generada con apoyo de IA; requiere revisión del supervisor.
+Supervisor de SST: ________ Firma: ________",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3822784_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""guantes"", ""lentes""]}",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-12760004_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""presente"", ""lentes"": ""no_visible"", ""faltante"": []}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-1267341.jpg,"Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-7579318_1.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-6231975.jpg,"Charla de 5 minutos: Hablemos del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 2 trabajadores sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-3975647_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""guantes"", ""lentes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-14507213.jpg,"Se observan 5 personas: 3 sin guantes de protección; 1 sin lentes de seguridad. Nivel de riesgo: medio. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Acciones inmediatas: Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-6931346.jpg,"De las 2 personas visibles, 2 no llevan chaleco reflectivo.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5973898_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+diagnostico,proyecto_epp\datos_locales\escenas\pexels-photo-7652049.jpg,"Nivel de riesgo alto. Hallazgos: 4 sin casco de seguridad; 3 sin chaleco reflectivo; 3 sin guantes de protección; 1 sin lentes de seguridad (de 4 personas visibles). Falta de casco de seguridad: riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras. Falta de chaleco reflectivo: riesgo de atropellos o golpes por montacargas y vehículos al no ser visto a tiempo. Falta de guantes de protección: riesgo de cortes, abrasiones y contacto con sustancias en las manos. Falta de lentes de seguridad: riesgo de ingreso de partículas, salpicaduras o polvo a los ojos. Qué hacer ahora: Detener la tarea del personal sin casco hasta que se lo coloque. Entregar chaleco reflectivo antes de continuar en zonas de tránsito. Proveer guantes adecuados a la tarea antes de manipular materiales. Proveer lentes de seguridad antes de continuar con la tarea.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-5668765_0.jpg,"{""casco"": ""no_visible"", ""chaleco"": ""no_visible"", ""guantes"": ""ausente"", ""lentes"": ""no_visible"", ""faltante"": [""guantes""]}",,
+seguimiento,proyecto_epp\datos_locales\escenas\pexels-photo-15016530.jpg,"De las 1 personas visibles, 1 no llevan casco de seguridad.",,
+charla,proyecto_epp\datos_locales\escenas\pexels-photo-3932718.jpg,"Charla de 5 minutos: Cinco minutos sobre el uso del casco de seguridad
+1. Objetivo: reforzar el uso del casco de seguridad.
+2. Qué observamos: En una inspección reciente se observó a 1 trabajador sin casco de seguridad.
+3. Riesgo: sin casco de seguridad hay riesgo de golpes en la cabeza por caída de objetos o impacto contra estructuras.
+4. Uso correcto: colocarlo antes de ingresar al área, ajustar el arnés interno y la correa, y reemplazarlo si presenta fisuras o golpes.
+5. Compromiso: nadie inicia la tarea sin su EPP completo; si falta, se solicita al supervisor.",,
+verificacion,proyecto_epp\datos_locales\recortes\pexels-photo-4483613_0.jpg,"{""casco"": ""ausente"", ""chaleco"": ""ausente"", ""guantes"": ""presente"", ""lentes"": ""ausente"", ""faltante"": [""casco"", ""chaleco"", ""lentes""]}",,
