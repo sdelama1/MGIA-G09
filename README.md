@@ -104,4 +104,7 @@ Para la demo, con el adaptador ya entrenado, ejecuta los Códigos 1 a 7 (el 7 so
 - Muga Ponce, Franco
 - Toledo Chiclayo, Diego Alonso
 
-Docente: Mg. Milton Vasquez Pari
+Docentes:
+
+- Mg. Milton Vasquez Pari (teoría)
+- Jesus Rafael Palacios Castillo (laboratorio)
