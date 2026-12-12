@@ -49,17 +49,21 @@ Las referencias de texto se generaron con plantillas, por lo que el ROUGE-L alto
 
 ## Requisitos
 
-- GPU NVIDIA con al menos 12 GB de VRAM (se desarrolló en una RTX 3080 Laptop de 16 GB).
-- Python 3.11 o superior (probado con 3.13) y unos 40 GB libres para el dataset, los modelos y las cachés.
+- GPU NVIDIA con CUDA. Se probó en una RTX 3080 Laptop de 16 GB; con menos memoria puede ser necesario bajar `IMG_MAX` o `N_TRAIN_USO`.
+- Python 3.13 (probado con 3.13.3) y unos 40 GB libres para el dataset, los modelos y las cachés. Todo se descarga dentro de la carpeta `cache/` del proyecto.
+- Conexión a internet la primera vez: se descargan SH17 desde Kaggle, Qwen3-VL y SigLIP desde Hugging Face y los pesos de YOLO desde GitHub.
+- Si Kaggle pide credenciales, coloca tu `kaggle.json` en la carpeta `.kaggle` de tu usuario o define `KAGGLE_USERNAME` y `KAGGLE_KEY`.
 
 ## Instalación
 
 ```bash
 python -m venv .venv
 .venv\Scripts\activate            # Windows  (Linux/macOS: source .venv/bin/activate)
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements.txt
 ```
+
+`requirements.txt` fija las versiones con las que se probó el proyecto.
 
 En VS Code, abre `Proyecto_EPP_Grupo9.ipynb` y selecciona el kernel de `.venv`.
 
@@ -79,7 +83,7 @@ Ejecuta las celdas en orden. La primera celda redirige todas las descargas y cac
 | Código 8 | Evaluación base vs QLoRA vs YOLO, equidad por iluminación |
 | Código 9 | Demo en Gradio |
 
-Los datos procesados, el adaptador LoRA y los checkpoints se guardan en `proyecto_epp/`, que no se sube al repositorio por su tamaño. El adaptador se genera al ejecutar el Código 7. Si ya existe, el notebook lo carga y omite el entrenamiento.
+Los datos procesados, el índice RAG, el adaptador LoRA y los checkpoints se guardan en `proyecto_epp/`, que no se sube al repositorio por su tamaño: la primera ejecución completa los genera. En la RTX 3080 el entrenamiento QLoRA (313 pasos) tomó unos 45 minutos; el procesamiento de SH17 y la evaluación del Código 8 también toman tiempo. Si el entrenamiento se interrumpe, al volver a ejecutar el Código 7 continúa desde el último checkpoint. En ejecuciones posteriores el notebook detecta lo que ya existe y lo carga sin repetirlo.
 
 Para la demo, con el adaptador ya entrenado, ejecuta los Códigos 1 a 7 (el 7 solo carga el adaptador) y luego el Código 9; el Código 8 se puede omitir. En [`imagenes_demo/`](imagenes_demo) hay seis imágenes del conjunto de prueba de SH17 para probarla.
 

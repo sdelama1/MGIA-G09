@@ -1,18 +1,21 @@
-# Instalar PRIMERO PyTorch con CUDA desde https://pytorch.org (selector "Get Started"), por ejemplo:
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
-# Luego:
-#   pip install -r requirements.txt
-transformers>=4.57
-accelerate
-peft
-bitsandbytes
-ultralytics
-kagglehub
-faiss-cpu
-imagehash
-gradio
-rouge-score
-pandas
-matplotlib
-ipykernel
-python-docx
+# Versiones probadas (Windows 11, Python 3.13.3, RTX 3080 Laptop 16 GB).
+# 1) Instalar PRIMERO PyTorch con CUDA:
+#    pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
+# 2) Luego:
+#    pip install -r requirements.txt
+transformers==5.26.0
+accelerate==1.16.0
+peft==0.22.0
+bitsandbytes==0.50.2
+huggingface_hub==2.6.0
+ultralytics==8.4.227
+kagglehub==1.0.3
+faiss-cpu==1.16.0
+ImageHash==4.3.2
+gradio==6.33.0
+fastapi==0.165.1
+rouge-score==0.1.2
+pandas==3.1.2
+matplotlib==3.11.2
+python-docx==1.2.0
+ipykernel==7.4.0
